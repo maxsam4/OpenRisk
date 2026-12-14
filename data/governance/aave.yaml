@@ -38,5 +38,7 @@ items:
 provenance:
   method: manual
   checkedUrl: "https://github.com/bgd-labs/aave-address-book/blob/main/src/ts/GovernanceV3Ethereum.ts"
-  lastChecked: "2026-06-04"
+  lastChecked: "2026-12-14"
   curator: "openrisk"
+  lastAttemptedFetchAt: 2026-12-14T23:45:11.931Z
+  lastSuccessfulFetchAt: 2026-12-14T23:45:11.931Z
